@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026233233946",
+    "project_id": "tracksphere-abhi",
+    "storage_bucket": "tracksphere-abhi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026233233946:android:33c0461baa828c18a257a3",
+        "android_client_info": {
+          "package_name": "com.example.tracksphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfsJg0adIf1Ka7e9xiF-N-giOmMtrJ-B0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
